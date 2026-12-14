@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vivir con el Tao · Guía práctica de Medicina China, Tao Yin y meditación</title>
+<meta name="description" content="Vivir con el Tao: guía práctica e independiente de Medicina China, Tao Yin y meditación. Cada palabra difícil se explica la primera vez. Para aprender, no es consejo médico.">
+<meta name="theme-color" content="#184F52">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23184F52'/><path d='M50 10a40 40 0 0 1 0 80 20 20 0 0 0 0-40 20 20 0 0 1 0-40' fill='%23FFF1D8'/><circle cx='50' cy='30' r='8' fill='%23184F52'/><circle cx='50' cy='70' r='8' fill='%23FFF1D8'/></svg>">
+<style>
+*{box-sizing:border-box} :root{--teal:#184F52;--teal2:#2F6F77;--terra:#C65B3C;--gold:#D7A83E;--paper:#FFF8EE;--card:#FFFDF8;--ink:#1E2A28;--muted:#5B6B68;--line:#EADCCB;--radius:20px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Ubuntu,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.55}
+body.night{background:#12262A;color:#EDF3F0} body.night .card,body.night header{background:#183A3D!important;color:#EDF3F0} body.night .muted{color:#C8D6D0!important}
+a{color:var(--teal2)} header{position:sticky;top:0;z-index:30;background:rgba(255,248,238,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px} .top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:10px 0}
+.brand b{letter-spacing:.12em;color:var(--terra);font-size:12px} .brand div{font-size:13px;font-weight:700}
+.controls{display:flex;flex-wrap:wrap;gap:6px} button,.btn{font:inherit;cursor:pointer;border:2px solid var(--line);background:#fff;border-radius:999px;padding:10px 14px;font-weight:800;min-height:44px}
+.btn{background:var(--terra);color:#fff;border-color:var(--terra)} .btn2{background:#fff;color:var(--teal)} .btn-gold{background:var(--gold);border-color:var(--gold);color:#222}
+.progress{height:8px;background:#EADCCB;border-radius:99px;overflow:hidden} .progress i{display:block;height:100%;background:var(--terra);width:0;transition:.3s}
+.skip{position:absolute;left:-9999px} .skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:99}
+.hero{display:grid;gap:18px;grid-template-columns:1.15fr .85fr;padding:28px 0 8px} @media(max-width:820px){.hero{grid-template-columns:1fr}}
+h1{font-family:Georgia,serif;font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.02;margin:10px 0} h2{font-family:Georgia,serif;font-size:clamp(1.9rem,5vw,3rem);line-height:1.1;margin:0 0 10px} h3{font-size:1.25rem;margin:0 0 8px}
+.chip{display:inline-block;background:#FFE3D3;color:#7A2E1B;border-radius:999px;padding:6px 12px;font-weight:800;font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 6px 20px rgba(0,0,0,.04)}
+.muted{color:var(--muted)} .small{font-size:14px} .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px} .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px} @media(max-width:820px){.grid2,.grid3{grid-template-columns:1fr}}
+section{padding:34px 0 8px;scroll-margin-top:110px} .nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0} .nav a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 13px;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px}
+.aviso{border-left:5px solid var(--terra);background:#FFF1D8;padding:14px;border-radius:12px}
+input[type=text],input[type=search],textarea,select{width:100%;padding:12px 14px;border:2px solid var(--line);border-radius:14px;font:inherit;background:#fff;color:inherit}
+textarea{min-height:90px} .quiz-opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0;font-weight:700}
+.quiz-opt.correct{background:#DFF3E2;border-color:#2E7D4A} .quiz-opt.wrong{background:#FDE4E4;border-color:#B42318}
+.badge{display:inline-block;background:#E4F3EA;border:1px solid #BFE3CB;border-radius:999px;padding:6px 10px;font-weight:800;font-size:13px;margin:3px}
+.badge.off{background:#EEE;border-color:#DDD;color:#888} .flash{perspective:800px} .flash-inner{transition:.35s;transform-style:preserve-3d;min-height:170px;position:relative} .flash.flip .flash-inner{transform:rotateY(180deg)} .face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;border-radius:16px;background:#fff;border:2px solid var(--line);backface-visibility:hidden} .back{transform:rotateY(180deg);background:#184F52;color:#fff}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:10px} @media(max-width:640px){.mem{grid-template-columns:repeat(2,1fr)}} .mem button{min-height:86px;font-size:14px;line-height:1.25}
+.bodyzone{border:2px solid var(--line);border-radius:14px;padding:12px;background:#fff;text-align:left;font-weight:800} .bodyzone.on{background:#184F52;color:#fff}
+.kv{display:flex;gap:10px;align-items:flex-start} .kv span{font-size:26px}
+footer{padding:36px 0 60px} .pill{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 11px;font-size:13px;font-weight:700}
+details{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:#fff;margin:8px 0} summary{cursor:pointer;font-weight:800}
+.text-lg{font-size:1.18rem} .text-xl{font-size:1.32rem} .text-sm{font-size:.92rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden} th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left} th{background:#184F52;color:#fff}
+.nota{background:#FFF1D8;border:1px dashed #CDBE9F;border-radius:14px;padding:14px}
+
+/* --- Mejoras v4: reset + perfiles + respiración + responsive --- */
+html{font-size:16px} html.tam1{font-size:18px} html.tam2{font-size:20px}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:#184F52;color:#fff;padding:14px 18px;border-radius:14px;font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.25s;z-index:100;max-width:calc(100vw - 32px);text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+dialog{border:none;border-radius:20px;padding:0;max-width:580px;width:calc(100vw - 32px);box-shadow:0 20px 50px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.dialog-body{padding:22px} .dialog-body h3{margin-top:0;font-size:1.4rem}
+.radio-card{display:block;border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0;cursor:pointer;background:#fff}
+.radio-card:has(input:checked){border-color:var(--terra);background:#FFF1D8}
+.radio-card input{width:20px;height:20px;vertical-align:middle;margin-right:8px}
+.perfil-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;border:2px solid var(--line);border-radius:14px;padding:12px;margin:8px 0;background:#fff}
+.perfil-row.activo{border-color:#184F52;background:#EAF3F1}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch} .table-wrap table{min-width:520px}
+input[type=range]{height:44px;accent-color:var(--terra)} input[type=range]::-webkit-slider-thumb{width:28px;height:28px}
+.orden-row{display:flex;align-items:center;gap:8px;margin:8px 0;flex-wrap:wrap} .orden-row button{min-width:48px}
+.flash-inner{min-height:220px} .face{overflow:auto}
+body.night input,body.night textarea,body.night select,body.night .quiz-opt,body.night .radio-card,body.night details,body.night table,body.night .face,body.night .perfil-row{background:#0F2A2E!important;color:#EDF3F0;border-color:#2A4A4E}
+body.night th{background:#0F2A2E!important} body.night .pill{background:#0F2A2E;color:#EDF3F0}
+body.lectura{line-height:1.85} body.lectura .nav,body.lectura #juegos,body.lectura #repaso{display:none} body.lectura .wrap{max-width:760px} body.lectura .card{font-size:1.12rem}
+/* Respiración guiada */
+.resp-wrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:8px 0}
+.resp-circle{width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7FC1C4,#2F6F77 55%,#184F52);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;box-shadow:0 12px 28px rgba(24,79,82,.35);transition:transform 1s ease,background 1s ease;will-change:transform}
+.resp-circle.fase-inhalar{transform:scale(1.32)}
+.resp-circle.fase-sostener{transform:scale(1.32);background:radial-gradient(circle at 35% 30%,#D7A83E,#C65B3C 60%,#184F52)}
+.resp-circle.fase-exhalar{transform:scale(1)}
+.resp-fase{font-size:1.45rem;font-weight:900;line-height:1.1}
+.resp-count{font-size:2.6rem;font-weight:900;line-height:1}
+.resp-bar{width:100%;max-width:360px;height:12px;background:#EADCCB;border-radius:999px;overflow:hidden}
+.resp-bar i{display:block;height:100%;background:#C65B3C;width:0%}
+@media(max-width:900px){.grid3{grid-template-columns:1fr 1fr} section{scroll-margin-top:190px} .hero{padding-top:16px}}
+@media(max-width:640px){.grid2,.grid3{grid-template-columns:1fr} .top{flex-direction:column;align-items:flex-start} .controls{width:100%} .controls button{flex:1 1 auto} section{scroll-margin-top:230px} h1{font-size:2.4rem} .mem{grid-template-columns:repeat(2,1fr)} .face{padding:14px} .perfil-row{flex-direction:column;align-items:stretch} .resp-circle{width:150px;height:150px} .resp-count{font-size:2.1rem} .resp-fase{font-size:1.25rem}}
+@media(min-width:641px) and (max-width:1024px){.grid3{grid-template-columns:1fr 1fr} section{scroll-margin-top:170px}}
+#btnArriba{position:fixed;right:16px;bottom:16px;z-index:90;border-radius:999px;background:#184F52;color:#fff;border-color:#184F52;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+<a class="skip" href="#inicio">Saltar al contenido</a>
+<div id="toast" role="status" aria-live="polite"></div>
+<header><div class="wrap">
+<div class="top"><div class="brand"><b>VIVIR CON EL TAO</b><div>Medicina China · Tao Yin · Meditación</div></div>
+<div class="controls" role="group" aria-label="Ajustes">
+<button id="btnMenos" aria-label="Achicar texto">A−</button><button id="btnMas" aria-label="Agrandar texto">A+</button>
+<button id="btnNoche" aria-pressed="false">🌙 Modo noche</button>
+<button id="btnSonido" aria-pressed="false">🔇 Sonido: apagado</button>
+<button id="btnLectura">📖 Lectura tranquila</button>
+</div></div>
+<div class="progress" aria-label="Progreso"><i id="barra"></i></div>
+<div class="small muted" style="padding:6px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center"><span id="resumenTop">0 de 13 secciones leídas · 0 puntos</span> · <span style="background:#184F52;color:#fff;border-radius:999px;padding:8px 12px;font-weight:800">👤 Perfil: <span id="nombrePerfilTop">Principal</span> <button onclick="abrirPerfiles()" style="background:#fff;color:#184F52;min-height:40px;padding:8px 10px;margin-left:4px">Cambiar</button></span> · <button id="btnExportar" style="padding:10px 14px;min-height:44px">⬇ Exportar</button> <label style="cursor:pointer;background:#fff;border:2px solid var(--line);border-radius:999px;padding:10px 14px;font-weight:800;display:inline-flex;align-items:center;min-height:44px">⬆ Importar <input id="fileImport" type="file" accept=".json,application/json" hidden></label> <button id="btnResetAbrir" style="padding:10px 14px;min-height:44px;background:#184F52;color:#fff;border-color:#184F52">🔄 Empezar de 0</button></div>
+</div></header>
+
+<main class="wrap">
+<section id="inicio">
+<div class="hero"><div>
+<span class="chip">Para empezar sin apuro</span>
+<h1>Vivir con el Tao</h1>
+<p class="text-xl muted">Un paseo tranquilo por la Medicina China, el Tao Yin y la meditación. Acá no hay que saber nada de antes.</p>
+<p>Cada palabra difícil se explica la primera vez que aparece. Con ejemplos de la vida real.</p>
+<div class="aviso"><strong>⚠ Aviso importante:</strong> esta es una guía independiente de estudio y práctica, inspirada en las enseñanzas del Tao. No es el libro original, ni está afiliada a su autor o editorial. Es para aprender. No es consejo médico. Ante un problema de salud, consultá a un profesional.</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px"><a class="btn" href="#tao" style="text-decoration:none;padding:12px 18px;border-radius:999px">Empezar el recorrido →</a><button class="btn btn2" onclick="seguirDondeQuede()">▶ Seguir donde quedé</button><a class="btn btn2" href="#juegos" style="text-decoration:none;padding:12px 18px;border-radius:999px">Ir a los juegos</a></div><div class="card" style="margin-top:12px"><p style="margin:0"><strong>👤 Estás en el perfil de <span id="nombrePerfilHero">Principal</span>.</strong> Cada perfil guarda su propio progreso.</p><p class="muted" style="margin:6px 0">Si lo usa otra persona, no borres nada: creá su perfil y cada uno sigue donde quedó.</p><div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn" onclick="abrirPerfiles()">👤 Cambiar / Crear perfil</button><button onclick="abrirReset()">🔄 Empezar de 0</button></div></div><div class="card" style="margin-top:12px"><p style="margin:0"><strong>🫁 Respiración guiada · 1 o 3 minutos.</strong> Mirá el círculo, no el texto. Inhalá, sostené, exhalá.</p><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px"><a class="btn" href="#respiracion" style="text-decoration:none;padding:12px 18px;border-radius:999px">🫁 Ir a respirar →</a></div></div>
+<nav class="nav" aria-label="Secciones"><a href="#tao">El Tao</a><a href="#yinyang">Yin Yang</a><a href="#medicina">Medicina China</a><a href="#taoyin">Tao Yin</a><a href="#respiracion">Respiración</a><a href="#meditacion">Meditación</a><a href="#vivir">Cada día</a><a href="#testimonio">Testimonio</a><a href="#casos">Mini-casos</a><a href="#glosario">Glosario</a><a href="#repaso">Repaso</a><a href="#juegos">Juegos</a><a href="#reflexion">Reflexión</a></nav>
+</div>
+<div class="card" style="text-align:center"><svg viewBox="0 0 200 200" width="180" height="180" role="img" aria-label="Símbolo Yin Yang: mitad oscura con punto claro y mitad clara con punto oscuro" style="max-width:100%"><circle cx="100" cy="100" r="96" fill="#fff" stroke="#183A3D" stroke-width="4"/><path d="M100 4 A96 96 0 0 1 100 196 A48 48 0 0 1 100 100 A48 48 0 0 0 100 4" fill="#183A3D"/><circle cx="100" cy="52" r="16" fill="#FFF7DE" stroke="#183A3D" stroke-width="2"/><circle cx="100" cy="148" r="16" fill="#183A3D"/></svg>
+<p style="font-family:Georgia,serif;font-size:1.35rem;line-height:1.3">“El Tao que puede nombrarse no es el Tao eterno.”</p><p class="muted">Dicho simple: lo más importante no se puede encerrar en una sola palabra.</p>
+<div class="card" style="text-align:left"><h3>Frase del día</h3><p id="fraseDia" style="font-family:Georgia,serif;font-size:1.15rem"></p><button id="btnFrase">Otra frase</button></div></div></div>
+<div class="grid3"><article class="card"><h3>1 · Leé a tu ritmo</h3><p>Cada sección es cortita. Tiene ejemplos de la vida real.</p></article><article class="card"><h3>2 · Probá con el cuerpo</h3><p>Respiración, movimiento suave y un minuto de calma.</p></article><article class="card"><h3>3 · Jugá y recordá</h3><p>El marcador suma tus aciertos mientras practicás.</p></article></div>
+<div class="card" style="margin-top:14px"><h3>Mapa del recorrido</h3><p class="muted">El Tao y vivir sin forzar → Yin Yang → Medicina China → Tao Yin → Meditación y Qi Gong → Vivir el Tao cada día → Testimonio → Mini-casos → Glosario → Juegos y práctica.</p>
+<h3 style="margin-top:14px">Tus insignias</h3><p class="muted">Se guardan con tu progreso. Las conseguidas tienen color.</p><div id="insignias"></div></div>
+<div class="nota" style="margin-top:14px"><strong>Qué se corrigió en esta versión:</strong> se eliminó una pregunta duplicada del quiz, se cambió “4 miradas” por “4 formas de diagnosticar”, se aclaró qué quiere decir <em>Yin</em> en <em>Tao Yin</em>, se reescribió la frase sobre 1999 con atribución clara, se completaron opciones que faltaban y se acortaron los párrafos. <a href="#correcciones">Ver lista completa</a>.</div>
+</section>
+
+<section id="tao"><span class="chip">Capítulo 2 · El camino</span><h2>El Tao y vivir sin forzar</h2>
+<div class="grid2"><div class="card"><h3>¿Quién fue Lao Tse?</h3><p>Lao Tse es el sabio al que se le atribuye el <strong>Tao Te King</strong>, un libro de <strong>81 capítulos breves</strong>.</p><p>Según el libro, lo escribió cuando se iba hacia el oeste. Cada capítulo es cortito.</p><p>Como una frase para masticar despacio.</p><p><strong>Tao</strong> quiere decir <strong>camino</strong> y también <strong>orden natural</strong>.</p><p>Es la manera en que la vida tiende a ir cuando no la empujamos de más.</p></div>
+<div class="card" style="background:#184F52;color:#fff"><h3>Wu Wei</h3><p><strong>Wu Wei</strong> es <strong>actuar sin forzar</strong>.</p><p>No es quedarse quieto. Es hacer lo que toca, como el agua.</p><p>El agua se adapta y sigue.</p><p>🚪 No empujar una puerta que dice “Tire”.</p><p>📚 Estudiar sin pelearte con el sueño.</p><p>💬 Conversar sin querer tener razón a toda costa.</p></div></div>
+<div class="card" style="margin-top:14px"><h3>El viejo y su caballo</h3><p>Un viejo pierde su caballo. ¿Mala suerte?</p><p>El caballo vuelve con otro. ¿Buena suerte?</p><p>El hijo se cae y se lastima la pierna. ¿Mala suerte?</p><p>Por esa pierna no va a la guerra. ¿Buena suerte?</p><p><strong>Moraleja:</strong> no etiquetes tan rápido. Lo que hoy parece malo, mañana puede abrir otra puerta.</p></div>
+<div style="margin-top:12px"><button class="btn2" onclick="marcar('tao')">✓ Marcar como leída</button> <button onclick="leerEnVozAlta('tao')">🔊 Escuchá esta sección</button> <button onclick="detenerVoz()">⏹ Detener voz</button></div>
+</section>
+
+<section id="yinyang"><span class="chip">Dos caras que se necesitan</span><h2>Yin Yang</h2>
+<div class="grid2"><div class="card"><p><strong>Yin</strong> es la cara quieta: noche, frío, descanso, luna.</p><p><strong>Yang</strong> es la cara activa: día, calor, movimiento, sol.</p><p>Se oponen, se necesitan y se transforman.</p><p>La noche se vuelve día. El día se vuelve noche.</p><p>El puntito dice algo clave: cada lado lleva un poquito del otro.</p><p>Nada es solo noche o solo día.</p>
+<label><strong>Mové el control y mirá el equilibrio</strong><br><input id="sliderYY" type="range" min="0" max="100" value="50" style="width:100%"></label>
+<p id="textoYY">En el medio queda el equilibrio.</p></div>
+<div class="card" style="text-align:center"><svg id="svgYY" viewBox="0 0 200 200" width="200" height="200" style="max-width:100%"><circle cx="100" cy="100" r="96" fill="#fff" stroke="#183A3D" stroke-width="4"/><path id="pathYY" d="M100 4 A96 96 0 0 1 100 196 A48 48 0 0 1 100 100 A48 48 0 0 0 100 4" fill="#183A3D"/><circle cx="100" cy="52" r="16" fill="#FFF7DE"/><circle cx="100" cy="148" r="16" fill="#183A3D"/></svg><p class="muted small">← Más Yin · Más Yang →</p><p>Si movés todo para un lado, falta el otro. El cuerpo necesita las dos caras.</p></div></div>
+<div class="card" style="margin-top:14px"><h3>Mini-check · Yin Yang</h3><div id="quizYY"></div></div>
+<div style="margin-top:12px"><button class="btn2" onclick="marcar('yinyang')">✓ Marcar como leída</button></div>
+</section>
+
+<section id="medicina"><span class="chip">Observar, prevenir, acompañar</span><h2>Medicina China</h2>
+<div class="card"><h3>Una historia de observación</h3><p>Durante miles de años, se observó la naturaleza y el cuerpo para entender la salud.</p><p>El libro nombra a <strong>Shen Nong</strong>, que probó plantas para conocerlas.</p><p>Es una imagen de observar con paciencia: probar, mirar y aprender de a poco.</p><p>También nombra al <strong>Huang Di Nei Jing</strong>, un texto antiguo y central.</p><p>En el libro aparece como base para entender el cuerpo, la prevención y el equilibrio.</p></div>
+<div class="grid2" style="margin-top:14px"><div class="card"><h3>¿Qué es el Qi?</h3><p><strong>Qi</strong> es la energía vital. Como la nafta que te mueve cada día.</p><p>Circula por los <strong>meridianos</strong>, canales como ríos.</p><p>Hay <strong>12 meridianos principales</strong>, nombrados por su órgano.</p><p>Más otros canales extraordinarios, como <strong>Ren Mai</strong> y <strong>Du Mai</strong>.</p></div>
+<div class="card"><h3>Los tres tesoros</h3><p><strong>Jing:</strong> esencia, tu reserva en el fondo.</p><p><strong>Qi:</strong> energía vital que te mueve.</p><p><strong>Shen:</strong> espíritu, la luz de la mirada.</p><p>Son imágenes para entender relaciones. No son solo el órgano físico.</p></div></div>
+<div class="card" style="margin-top:14px"><h3>Cinco elementos · Se alimentan entre sí</h3><p><strong>Madera alimenta a Fuego → Tierra → Metal → Agua → Madera.</strong></p><div class="table-wrap"><table><tr><th>Elemento</th><th>Órgano</th><th>Estación</th></tr><tr><td>Madera</td><td>Hígado</td><td>Primavera</td></tr><tr><td>Fuego</td><td>Corazón</td><td>Verano</td></tr><tr><td>Tierra</td><td>Bazo-Páncreas</td><td>Canícula (fin del verano)</td></tr><tr><td>Metal</td><td>Pulmón</td><td>Otoño</td></tr><tr><td>Agua</td><td>Riñón</td><td>Invierno</td></tr></table></div>
+<p style="margin-top:10px"><strong>Ciclo de control:</strong> Madera controla a Tierra, Fuego a Metal, Tierra a Agua, Metal a Madera, Agua a Fuego.</p><p>Control acá no es mandar. Es poner límite, como un freno suave.</p></div>
+<div class="grid2" style="margin-top:14px"><div class="card"><h3>Órganos Yin · Guardan</h3><p>Corazón, Hígado, Bazo-Páncreas, Pulmón, Riñón.</p><p>Guardas y sostienen. Como una despensa cuidada.</p></div><div class="card"><h3>Vísceras Yang · Transforman</h3><p>Vesícula, Estómago, Intestino Delgado, Intestino Grueso, Vejiga, Triple Recalentador.</p><p>Transforman y transportan. Como una cocina en movimiento.</p></div></div>
+<div class="card" style="margin-top:14px"><h3>Diagnóstico en 4 formas <span class="pill">Antes decía “4 miradas” · Corregido</span></h3><p>En Medicina China se diagnostica de cuatro formas. No son cuatro miradas literales.</p><ol><li><strong>1 · Mirar:</strong> se observan la cara y la lengua.</li><li><strong>2 · Escuchar y oler:</strong> se escuchan la voz y la respiración.</li><li><strong>3 · Preguntar:</strong> qué sentís y cómo vivís.</li><li><strong>4 · Tocar:</strong> se toca el pulso en la muñeca.</li></ol><p>El pulso se toca en 3 posiciones y a 3 profundidades.</p><p>Según el libro, se describen muchas cualidades. Por ejemplo: flotante, profundo, lento, rápido.</p></div>
+<div class="card" style="margin-top:14px"><h3>¿Cómo se acompaña?</h3><p><strong>Acupuntura:</strong> agujas muy finas en puntos de los meridianos.</p><p><strong>Ventosas:</strong> vasitos que hacen succión sobre la piel.</p><p><strong>Comer según tu estado y la estación.</strong></p><p><strong>Prevención de todos los días:</strong> comer, dormir, moverse y calmarse.</p><p>Como medicina cotidiana. Sin apuro.</p></div>
+<div style="margin-top:12px"><button class="btn2" onclick="marcar('medicina')">✓ Marcar como leída</button></div>
+</section>
+
+<section id="taoyin"><span class="chip">Mover, respirar, prestar atención</span><h2>Tao Yin</h2>
+<p><strong>Tao Yin</strong> es gimnasia suave para guiar el Qi.</p>
+<div class="nota"><strong>Aclaración corregida:</strong> en <em>Tao Yin</em>, <strong>Tao</strong> quiere decir <strong>guiar</strong> y <strong>Yin</strong> quiere decir <strong>estirar</strong>. En general, <em>Tao</em> también se usa como <em>camino</em>. Son dos usos de la misma palabra, no una contradicción.</div>
+<div class="card" style="margin-top:14px"><h3>Principios del cuerpo</h3><p><strong>Tan Tien:</strong> tu centro, bajo el ombligo y hacia adentro.</p><p>Como cerrar un cierre, sin apretar de más.</p><p><strong>Si duele, pará.</strong> Hacelo más chico. No fuerces.</p><p>Todos combinan movimiento lento + respiración + atención.</p><p>Se repiten unas 5 veces, se descansa y se siente el efecto.</p></div>
+<div id="ejercicios" class="grid3" style="margin-top:14px"></div>
+<div style="margin-top:12px"><button class="btn2" onclick="marcar('taoyin')">✓ Marcar como leída</button></div>
+</section>
+
+<section id="respiracion"><span class="chip">Para practicar ahora</span><h2>Respiración guiada</h2>
+<p>Mirá el círculo. No hace falta contar con la cabeza: el círculo te marca el ritmo y el número grande te dice cuántos segundos quedan de cada parte.</p>
+<div class="card"><div class="resp-wrap">
+<div id="respCircle" class="resp-circle" role="status" aria-live="polite"><div id="respFase" class="resp-fase">Listo</div><div id="respCount" class="resp-count">—</div><div class="small" id="respCiclo">Ciclo: Inhalá 4 · Sostené 4 · Exhalá 6</div></div>
+<p id="respMsg" class="muted" style="margin:0">Sentate cómodo. Aflojá hombros. Cuando toques Empezar, el círculo empieza a crecer.</p>
+<div class="resp-bar" aria-hidden="true"><i id="respBarra"></i></div>
+<p id="respTimer" class="muted" style="margin:0">Tiempo: 0:00 / 1:00 · Vueltas: 0</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center"><button class="btn" onclick="iniciarRespiracion(1)">🫁 Empezar 1 minuto</button><button class="btn" onclick="iniciarRespiracion(3)">🫁 Empezar 3 minutos</button><button onclick="detenerRespiracion()">⏹ Detener</button></div>
+<p class="small muted">Sin audio obligatorio. Funciona en silencio. Si algo molesta, pará y hacelo más suave. No es consejo médico.</p>
+</div></div>
+<div style="margin-top:12px"><button class="btn2" onclick="marcar('respiracion')">✓ Marcar como leída</button></div>
+</section>
+<section id="meditacion"><span class="chip">Trabajo con la energía</span><h2>Meditación y Qi Gong</h2>
+<p><strong>Qi Gong</strong> es trabajo con la energía: ejercicios + respiración + atención.</p>
+<div class="grid2"><div class="card"><h3>Práctica guiada · Sonrisa Interior</h3><p>Sonreírle a tu cuerpo, de a una zona, con calma y sin forzar.</p><ol><li>Sentate cómodo. Aflojá hombros.</li><li>Pensá en algo que te dé calma.</li><li>Sonreí por dentro hacia tu frente y ojos.</li><li>Bajá la sonrisa al corazón.</li><li>Bajá la sonrisa al abdomen (Tan Tien).</li><li>Quedate un momento sintiendo esa calma.</li></ol><button class="btn" onclick="iniciarPractica('sonrisa')">▶ Empezar 1 minuto</button> <button onclick="detenerPractica()">⏹ Detener</button><p id="timerSonrisa" class="muted">Tiempo: 0:00 / 1:00</p></div>
+<div class="card"><h3>Órbita Microcósmica</h3><p>El Qi sube por <strong>Du Mai</strong> atrás y baja por <strong>Ren Mai</strong> adelante.</p><p>Como una vuelta. Sin forzar la respiración.</p><p><strong>Sonidos:</strong> sonidos suaves para soltar tensión.</p><p>En el libro cada sonido se asocia a un órgano.</p><p><strong>Meditación del Loto:</strong> una práctica de calma del libro.</p></div></div>
+<div class="card" style="margin-top:14px"><h3>Falun Dafa / Falun Gong según el libro</h3><p>El libro presenta esta práctica con <strong>5 ejercicios</strong>: 4 de pie y 1 meditación sentado.</p><p>Y con <strong>3 principios</strong>: Verdad, Benevolencia y Tolerancia.</p><p>Esto se presenta como contenido del libro, no como recomendación médica.</p><p>Si algo molesta, pará y hacelo más suave.</p></div>
+<div style="margin-top:12px"><button class="btn2" onclick="marcar('meditacion')">✓ Marcar como leída</button></div>
+</section>
+
+<section id="vivir"><span class="chip">Pequeños hábitos</span><h2>Vivir el Tao cada día</h2>
+<div class="grid3" id="habitos"></div>
+<div class="card" style="margin-top:14px"><h3>El leñador y el hada</h3><p>El libro menciona este cuento como ejemplo.</p><p>El tiempo se siente distinto cuando estás en calma.</p><p>Un rato en calma puede parecer corto. Y a la vez, te deja mucho.</p></div>
+<div style="margin-top:12px"><button class="btn2" onclick="marcar('vivir')">✓ Marcar como leída</button></div>
+</section>
+
+<section id="testimonio"><div class="card" style="background:#FFFDF8"><span class="chip">El testimonio final del libro</span><h2>La historia del autor, en sus palabras</h2>
+<p>El libro cierra con la historia personal del autor.</p><p>Él es médico de Medicina Tradicional China y practicante de Falun Dafa.</p><p>Cuenta cómo la práctica cambió su forma de sentir el Qi y de meditar.</p>
+<p><strong>Versión corregida y con atribución:</strong> el autor relata que, según su versión, desde 1999 Falun Dafa está prohibido en China.</p>
+<p>También cuenta que él decidió hacer activismo pacífico informando.</p>
+<p>Esto se presenta como relato del autor, no como lección médica.</p><p>Acá no se incluyen detalles gráficos.</p>
+</div><div style="margin-top:12px"><button class="btn2" onclick="marcar('testimonio')">✓ Marcar como leída</button></div></section>
+
+<section id="casos"><span class="chip">Ejemplos de la vida real</span><h2>Mini-casos</h2>
+<p>Situaciones cercanas para entender las ideas del libro. No son diagnósticos ni recetas.</p>
+<div class="grid3">
+<article class="card"><h3>Caso A · Una noche sin dormir</h3><p>Te acostaste y la cabeza no para. Repasás el día y cada ruido te despierta.</p><p>El libro lo conecta con <strong>Fuego / Corazón</strong> y con exceso de Yang.</p><p>Mucho movimiento y poca quietud.</p><p><strong>Hábito del libro:</strong> bajar el ritmo, respiración suave y Sonrisa Interior.</p><p>Sin obligarte a dormir. Si esto se repite, consultá a un profesional.</p></article>
+<article class="card"><h3>Caso B · Un día de mucho enojo</h3><p>Algo te hizo enojar mucho. Sentís el cuerpo tenso y la mandíbula apretada.</p><p>El libro lo conecta con <strong>Madera / Hígado</strong> y con la ira.</p><p><strong>Hábito del libro:</strong> mover el cuerpo suave, exhalar largo y no forzar.</p><p>Sin aguantar todo adentro. Si te desborda seguido, consultá a un profesional.</p></article>
+<article class="card"><h3>Caso C · Un día de mucha tristeza</h3><p>Te sentís bajoneado, con pocas ganas y el pecho apretado.</p><p>El libro lo conecta con <strong>Metal / Pulmón</strong> y con la tristeza.</p><p><strong>Hábito del libro:</strong> respiración profunda suave, caminar al aire y postura erguida.</p><p>De a poco. Si la tristeza dura, consultá a un profesional.</p></article>
+</div><div style="margin-top:12px"><button class="btn2" onclick="marcar('casos')">✓ Marcar como leída</button></div>
+</section>
+
+<section id="glosario"><h2>Glosario</h2><p>Buscá una palabra y mirá su significado simple.</p>
+<input id="buscarGlosario" type="search" placeholder="Escribí, por ejemplo: Qi, Meridiano, Wu Wei…" aria-label="Buscar en el glosario">
+<div id="listaGlosario" class="grid2" style="margin-top:14px"></div>
+<div style="margin-top:12px"><button class="btn2" onclick="marcar('glosario')">✓ Marcar como leída</button></div>
+</section>
+
+<section id="repaso"><h2>Repaso con tarjetas</h2><p>Tocá una tarjeta para darla vuelta. Después marcá si te la acordaste.</p>
+<div class="card"><div class="flash" id="flashCard"><div class="flash-inner"><div class="face"><div><div class="muted small">Pregunta · Tocá para dar vuelta</div><h3 id="flashQ"></h3></div></div><div class="face back"><div><div class="small">Respuesta</div><p id="flashA" style="font-size:1.1rem"></p></div></div></div></div>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px"><button onclick="voltear()">🔄 Dar vuelta</button><button class="btn" onclick="flashBien()">✓ Me la acordé (+2)</button><button onclick="flashRepaso()">↻ La repaso</button><button onclick="flashSig()">Siguiente →</button></div><p id="flashInfo" class="muted"></p></div>
+<div style="margin-top:12px"><button class="btn2" onclick="marcar('repaso')">✓ Marcar como leída</button></div>
+</section>
+
+<section id="juegos"><h2>Juegos y práctica</h2><p>Cada acierto suma 10 puntos. Si te equivocás, te explico por qué. Acá no hay apuro.</p>
+<div class="card"><h3>Quiz 1 · ¿Qué recordás?</h3><div id="quiz1"></div></div>
+<div class="card" style="margin-top:14px"><h3>Juego 5 · Ordená el ciclo</h3><p>Ordená los 5 elementos: Madera → Fuego → Tierra → Metal → Agua.</p><div id="ordenCiclo" style="display:flex;flex-wrap:wrap;gap:8px"></div><p id="msgCiclo" class="muted"></p><button class="btn" onclick="verificarCiclo()">Verificar ciclo (+10)</button> <button onclick="mezclarCiclo()">Mezclar</button></div>
+<div class="card" style="margin-top:14px"><h3>Juego 6 · ¿Quién controla a quién?</h3><p id="preguntaControl"></p><div id="opcionesControl"></div></div>
+<div class="card" style="margin-top:14px"><h3>Memoria · Pares concepto–definición</h3><p>Tocá dos cartas. Si forman un par, quedan a la vista.</p><div class="mem" id="memoria"></div><p id="msgMem"></p><button onclick="reiniciarMemoria()">🔄 Jugar de nuevo la memoria</button></div>
+<div class="card" style="margin-top:14px"><h3>Completá las frases</h3><div id="frases"></div></div>
+<div style="margin-top:12px"><button class="btn2" onclick="marcar('juegos')">✓ Marcar como leída</button></div>
+</section>
+
+<section id="reflexion"><h2>Reflexión</h2><p>Escribí con tus palabras. No hay respuestas correctas.</p>
+<div class="card"><label><strong>¿Cuándo forzaste algo esta semana?</strong><textarea id="r1" placeholder="Escribí acá, a tu ritmo…"></textarea></label>
+<label><strong>¿Qué parte de tu día es más Yin y cuál más Yang?</strong><textarea id="r2" placeholder="Escribí acá, a tu ritmo…"></textarea></label>
+<label><strong>¿Qué pequeño hábito querés cuidar?</strong><textarea id="r3" placeholder="Escribí acá, a tu ritmo…"></textarea></label>
+<button class="btn" onclick="guardarReflexion()">💾 Guardar reflexión</button><p id="msgReflex" class="muted"></p><div id="listaReflex"></div></div>
+<div style="margin-top:12px"><button class="btn2" onclick="marcar('reflexion')">✓ Marcar como leída</button></div>
+</section>
+
+<section id="correcciones"><div class="card"><h2>Qué se corrigió y qué mejoró</h2>
+<h3>Correcciones</h3><ul><li><strong>Quiz duplicado:</strong> había dos veces “¿A quién alimenta la Madera?”. Quedó una sola. La otra se cambió por una pregunta nueva sobre la pareja Hígado–Vesícula.</li>
+<li><strong>“4 miradas”:</strong> ahora es “4 formas de diagnosticar”: mirar, escuchar y oler, preguntar, tocar. Así no se confunde mirar con el conjunto.</li><li><strong>Tao Yin:</strong> se aclaró que <em>Tao</em> es guiar y <em>Yin</em> es estirar en este nombre. Y que <em>Tao</em> también se usa como camino en general.</li><li><strong>Frase sobre 1999:</strong> se reescribió con sujeto claro y atribución: “el autor relata que, según su versión…”. Sin detalles gráficos.</li><li><strong>Opciones incompletas:</strong> en “¿Qué puede faltar si hay mucho Yang?” ahora la correcta es “Descanso y quietud”. En “¿Cuál es más Yin?” la correcta es “La medianoche”.</li><li><strong>Ortografía y voseo:</strong> se unificó el voseo rioplatense: <em>Sentate, Aflojá, Buscá, Dejá, Pensá, Tocá, Probá, Pará, Hacelo</em>. Con tilde donde corresponde.</li><li><strong>Párrafos:</strong> se acortaron los bloques largos a ideas de unas 25 palabras, para leer sin apuro.</li></ul>
+<h3>Mejoras</h3><ul><li><strong>Más liviano:</strong> sin React ni fuente embebida pesada. Un solo HTML, sin internet, que abre rápido en compu, celular y tablet.</li><li><strong>Respaldo:</strong> botones Exportar / Importar progreso y reflexiones en JSON. Y Borrar todo con confirmación.</li><li><strong>Sonido opcional:</strong> apagado al inicio, con botón visible. Nunca bloquea el uso. La lectura en voz alta también es opcional.</li><li><strong>Accesibilidad:</strong> saltar al contenido, botones grandes, foco visible, modo noche, tamaño de texto y lectura tranquila.</li><li><strong>Progreso real:</strong> 12 secciones, puntos, insignias y resumen. Todo se guarda en este navegador.</li></ul>
+<p class="muted">Esta versión conserva el contenido del libro tal como estaba en tu archivo, con las correcciones arriba. No inventa datos nuevos ni cambia el sentido.</p></div></section>
+
+<section id="recorrido"><div class="card" style="border:2px solid #184F52"><h2>👤 Perfiles en este celular o compu</h2><p>Cada persona tiene su perfil, con su propio progreso. Sin cuenta, sin contraseña, solo un nombre.</p><p class="muted">Ejemplo: Ana y Pedro pueden usar el mismo celular. Cada uno abre su perfil y sigue donde quedó.</p><div id="listaPerfilesResumen"></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px"><button class="btn" onclick="abrirPerfiles()">👤 Cambiar / Crear perfil</button><button onclick="exportarTodosPerfiles()">⬇ Exportar todos los perfiles</button></div></div>
+<div class="card" style="border:2px solid var(--terra);margin-top:14px"><h2>¿Empezar de 0 o lo usa otra persona?</h2><p>Si querés volver a empezar vos, usá el reset. Si lo va a usar otra persona, mejor creá un perfil nuevo: así no se borra el tuyo.</p><div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn" onclick="abrirReset()">🔄 Empezar de 0</button><button onclick="exportarProgreso()">⬇ Primero exportar mi progreso</button></div></div>
+<div class="card" style="margin-top:14px"><h2>Tu recorrido</h2><p id="resumenFinal"></p><div id="insignias2"></div><button class="btn" onclick="marcar('recorrido')">✓ Marcar esta sección</button></div></section>
+</main>
+<dialog id="dialogReset" aria-labelledby="tituloReset"><div class="dialog-body">
+<h3 id="tituloReset">¿Empezar de 0?</h3>
+<p>Elegí qué borrar. Por defecto solo se borra el perfil activo: <strong><span id="resetPerfilNombre">Principal</span></strong>.</p>
+<label class="radio-card"><input type="radio" name="resetTipo" value="todo" checked> <strong>Borrar todo este perfil</strong> — secciones, puntos, insignias, reflexiones y hábitos de este perfil.</label>
+<label class="radio-card"><input type="radio" name="resetTipo" value="puntos"> <strong>Solo puntos y juegos</strong> — vuelve los puntos a 0 y reinicia los juegos. Mantiene secciones leídas y reflexiones.</label>
+<label class="radio-card"><input type="radio" name="resetTipo" value="reflex"> <strong>Solo reflexiones</strong> — borra solo lo que escribiste en Reflexión.</label>
+<label style="display:flex;gap:8px;align-items:center;margin:12px 0"><input type="checkbox" id="chkExportarAntes" checked style="width:22px;height:22px"> Primero exportar mi progreso (recomendado)</label>
+<label style="display:flex;gap:8px;align-items:center;margin:12px 0"><input type="checkbox" id="chkTodosPerfiles" style="width:22px;height:22px"> Aplicar también a <strong>todos los perfiles</strong> de este navegador.</label>
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;margin-top:14px"><button onclick="cerrarReset()">Cancelar</button><button class="btn" onclick="confirmarReset()">Sí, empezar de 0</button></div>
+</div></dialog>
+<dialog id="dialogPerfil" aria-labelledby="tituloPerfil"><div class="dialog-body">
+<h3 id="tituloPerfil">👤 Perfiles</h3>
+<p>Cada perfil guarda su propio progreso en este navegador. Sin cuenta, sin contraseña.</p>
+<div id="listaPerfilesDialogo"></div>
+<label><strong>Crear un perfil nuevo</strong><br><input id="inputNuevoPerfil" type="text" placeholder="Por ejemplo: Ana, Pedro, Mamá…" maxlength="30" style="margin-top:6px"></label>
+<button class="btn" onclick="crearPerfilDesdeInput()" style="margin-top:8px">➕ Crear y usar este perfil</button>
+<label style="display:block;margin-top:16px"><strong>Renombrar el perfil actual</strong><br><input id="inputRenombrar" type="text" maxlength="30" style="margin-top:6px"></label>
+<button onclick="renombrarPerfilActual()" style="margin-top:8px">✏️ Renombrar perfil actual</button>
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;margin-top:16px"><button onclick="cerrarPerfiles()">Cerrar</button></div>
+</div></dialog>
+<button id="btnArriba" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">↑ Arriba</button>
+<div class="wrap"><div class="card" style="margin-top:16px"><h3>Sobre este sitio</h3><p><strong>Vivir con el Tao</strong> es una guía de estudio y práctica creada para aprender y practicar, con explicaciones propias y ejemplos de la vida real.</p><p class="muted">No reproduce el texto del libro, no es el libro original, y no está afiliada a su autor ni a su editorial. Si querés leer el libro original, buscalo por su título y autor en tu librería.</p></div></div>
+<footer class="wrap"><p class="muted">Sitio divulgativo para aprender. No es consejo médico: ante un problema de salud, consultá a un profesional.</p><p class="small muted">Hecho como un solo archivo HTML, sin dependencias externas. Funciona sin internet.</p></footer>
+
+<script>
+let _perfilesData={activo:'Principal',perfiles:{}};
+function estadoVacio(){ return {leidas:[],puntos:0,reflexiones:[],habitos:[],sonido:false,noche:false,tam:0,lectura:false}; }
+function cargarPerfiles(){
+  try{ let raw=localStorage.getItem('tao-para-vivir:perfiles:v1'); if(raw){ let d=JSON.parse(raw); if(d&&d.perfiles&&typeof d.perfiles==='object'){ _perfilesData=d; if(!_perfilesData.activo||!_perfilesData.perfiles[_perfilesData.activo]) _perfilesData.activo=Object.keys(_perfilesData.perfiles)[0]||'Principal'; return; } } }catch{}
+  try{ let g=JSON.parse(localStorage.getItem('tao-para-vivir:v2')||'{}'); if(g&&typeof g==='object'&&(g.leidas||g.puntos||g.reflexiones)){ _perfilesData={activo:'Principal',perfiles:{'Principal':{...estadoVacio(),...g}}}; guardarPerfiles(); return; } }catch{}
+  _perfilesData={activo:'Principal',perfiles:{'Principal':estadoVacio()}};
+}
+function guardarPerfiles(){ try{ _perfilesData.perfiles[_perfilesData.activo]=estado; localStorage.setItem('tao-para-vivir:perfiles:v1',JSON.stringify(_perfilesData)); }catch{} }
+cargarPerfiles();
+let estado={...estadoVacio(),...(_perfilesData.perfiles[_perfilesData.activo]||{})};
+function nombrePerfil(){ return _perfilesData.activo||'Principal'; }
+function guardar(){ guardarPerfiles(); actualizar(); }
+function actualizar(){let total=12; let n=estado.leidas.length; document.getElementById('barra').style.width=Math.round(n/total*100)+'%'; document.getElementById('resumenTop').textContent='Perfil '+nombrePerfil()+' · '+n+' de '+total+' secciones leídas · '+estado.puntos+' puntos'; let _np1=document.getElementById('nombrePerfilTop'); if(_np1) _np1.textContent=nombrePerfil(); let _np2=document.getElementById('nombrePerfilHero'); if(_np2) _np2.textContent=nombrePerfil(); let _np3=document.getElementById('resetPerfilNombre'); if(_np3) _np3.textContent=nombrePerfil(); pintarPerfilesResumen(); let ins=[['Explorador del Tao',estado.leidas.includes('tao')],['Guardián del Yin Yang',estado.leidas.includes('yinyang')],['Ordená bien el ciclo',estado.puntos>=10],['Practicante en calma',estado.leidas.includes('meditacion')],['Recorrido completo',n>=12]]; let h=ins.map(x=>'<span class="badge '+(x[1]?'':'off')+'">'+(x[1]?'✓ ':'')+x[0]+'</span>').join(' '); document.getElementById('insignias').innerHTML=h; document.getElementById('insignias2').innerHTML=h; document.getElementById('resumenFinal').textContent='Llevás '+n+' de '+total+' secciones. Puntos: '+estado.puntos+'. Reflexiones guardadas: '+estado.reflexiones.length+'. Seguí un pasito a la vez, sin forzar.'; document.body.classList.toggle('night',!!estado.noche); document.getElementById('btnNoche').textContent=estado.noche?'☀ Modo día':'🌙 Modo noche'; document.getElementById('btnSonido').textContent=estado.sonido?'🔊 Sonido: prendido':'🔇 Sonido: apagado'; document.documentElement.classList.remove('tam1','tam2'); if(estado.tam===1) document.documentElement.classList.add('tam1'); if(estado.tam===2) document.documentElement.classList.add('tam2'); document.body.classList.toggle('lectura',!!estado.lectura); }
+function toast(msg){ let el=document.getElementById('toast'); el.textContent=msg; el.classList.add('show'); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove('show'),3000); }
+function marcar(id){ if(!estado.leidas.includes(id)){estado.leidas.push(id); estado.puntos+=10; sonar(); guardar(); toast('✓ Sección marcada como leída. +10 puntos.');} else { toast('Esa sección ya estaba marcada como leída.'); } }
+function sonar(){ if(!estado.sonido) return; try{let C=window.AudioContext||window.webkitAudioContext; if(!C) return; let ctx=new C(); let o=ctx.createOscillator(), g=ctx.createGain(); o.type='sine'; o.frequency.setValueAtTime(523,ctx.currentTime); o.frequency.linearRampToValueAtTime(784,ctx.currentTime+.12); g.gain.setValueAtTime(.0001,ctx.currentTime); g.gain.exponentialRampToValueAtTime(.08,ctx.currentTime+.03); g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+.35); o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime+.4);}catch{} }
+let frases=["“El Tao que puede nombrarse no es el Tao eterno.”","“Fluir como el agua.”","“La noche se vuelve día.”","“Conocete a vos mismo y conocé a los demás.”","“Actuar sin forzar, como el agua.”"]; let fi=0;
+function otraFrase(){ fi=(fi+1)%frases.length; document.getElementById('fraseDia').textContent=frases[fi]; }
+document.getElementById('btnFrase').onclick=otraFrase; otraFrase();
+document.getElementById('btnNoche').onclick=()=>{estado.noche=!estado.noche; guardar();};
+document.getElementById('btnSonido').onclick=()=>{estado.sonido=!estado.sonido; guardar(); if(estado.sonido) sonar();};
+document.getElementById('btnMenos').onclick=()=>{estado.tam=Math.max(0,(estado.tam||0)-1); guardar();};
+document.getElementById('btnMas').onclick=()=>{estado.tam=Math.min(2,(estado.tam||0)+1); guardar();};
+document.getElementById('btnLectura').onclick=()=>{estado.lectura=!estado.lectura; guardar(); toast(estado.lectura?'Estás en modo lectura tranquila: letra más grande y fondo suave.':'Saliste del modo lectura tranquila.');};
+function exportarProgreso(){ guardarPerfiles(); let data={version:1,activo:nombrePerfil(),perfil:estado}; let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}); let a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='vivir-con-el-tao-'+nombrePerfil().toLowerCase().replace(/[^a-z0-9]+/g,'-')+'-progreso.json'; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000); toast('Progreso de '+nombrePerfil()+' exportado.'); }
+function exportarTodosPerfiles(){ guardarPerfiles(); let blob=new Blob([JSON.stringify({version:1,activo:_perfilesData.activo,perfiles:_perfilesData.perfiles},null,2)],{type:'application/json'}); let a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='vivir-con-el-tao-todos-los-perfiles.json'; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000); toast('Todos los perfiles exportados.'); }
+document.getElementById('btnExportar').onclick=exportarProgreso;
+document.getElementById('fileImport').onchange=e=>{let f=e.target.files[0]; if(!f) return; let r=new FileReader(); r.onload=()=>{try{let d=JSON.parse(r.result); if(d&&d.perfiles&&typeof d.perfiles==='object'){ _perfilesData={activo:d.activo||Object.keys(d.perfiles)[0],perfiles:d.perfiles}; guardarPerfiles(); toast('Todos los perfiles importados.'); setTimeout(()=>location.reload(),400); } else if(d&&d.perfil&&typeof d.perfil==='object'){ let nombre=d.activo||nombrePerfil(); _perfilesData.perfiles[nombre]=d.perfil; _perfilesData.activo=nombre; guardarPerfiles(); toast('Perfil '+nombre+' importado.'); setTimeout(()=>location.reload(),400); } else if(d&&typeof d==='object'&&(d.leidas||d.puntos!==undefined)){ _perfilesData.perfiles[nombrePerfil()]={...estadoVacio(),...d}; guardarPerfiles(); toast('Progreso importado en '+nombrePerfil()+'.'); setTimeout(()=>location.reload(),400); } else toast('Ese archivo no tiene un progreso válido.');}catch{toast('No se pudo leer ese archivo.');}}; r.readAsText(f);};
+document.getElementById('btnResetAbrir').onclick=abrirReset;
+function abrirReset(){ let d=document.getElementById('dialogReset'); if(d.showModal) d.showModal(); else d.setAttribute('open',''); }
+function cerrarReset(){ let d=document.getElementById('dialogReset'); if(d.close) d.close(); else d.removeAttribute('open'); }
+function confirmarReset(){ let tipo=document.querySelector('input[name="resetTipo"]:checked')?.value||'todo'; let exportar=document.getElementById('chkExportarAntes')?.checked; let todos=document.getElementById('chkTodosPerfiles')?.checked; if(exportar) exportarProgreso(); cerrarReset(); try{window.speechSynthesis&&window.speechSynthesis.cancel();}catch{} if(timerInt) clearInterval(timerInt); detenerRespiracion(); if(todos){ localStorage.removeItem('tao-para-vivir:perfiles:v1'); localStorage.removeItem('tao-para-vivir:v2'); sessionStorage.setItem('tao-reset-msg','Listo, se borraron todos los perfiles. Empezás de 0.'); setTimeout(()=>location.reload(),350); return; } if(tipo==='todo'){ estado=estadoVacio(); guardarPerfiles(); sessionStorage.setItem('tao-reset-msg','Listo, el perfil '+nombrePerfil()+' empieza de 0. Los otros perfiles quedaron intactos.'); setTimeout(()=>location.reload(),350); } else if(tipo==='puntos'){ estado.puntos=0; guardar(); sessionStorage.setItem('tao-reset-msg','Puntos y juegos reiniciados en '+nombrePerfil()+'.'); setTimeout(()=>location.reload(),350); } else { estado.reflexiones=[]; guardar(); sessionStorage.setItem('tao-reset-msg','Reflexiones borradas en '+nombrePerfil()+'.'); setTimeout(()=>location.reload(),350); } }
+function seguirDondeQuede(){ let orden=['tao','yinyang','medicina','taoyin','respiracion','meditacion','vivir','testimonio','casos','glosario','repaso','juegos','reflexion']; let sig=orden.find(id=>!estado.leidas.includes(id))||'inicio'; document.getElementById(sig)?.scrollIntoView({behavior:'smooth'}); toast(sig==='inicio'?'Ya marcaste todo como leído. Te llevo al inicio.':'Te llevo a '+sig+'.'); }
+function pintarPerfilesResumen(){ let el=document.getElementById('listaPerfilesResumen'); if(!el) return; let nombres=Object.keys(_perfilesData.perfiles||{}); el.innerHTML=nombres.map(n=>{ let e=_perfilesData.perfiles[n]||{}; return '<span class="badge '+(n===nombrePerfil()?'':'off')+'">👤 '+n+' · '+(e.leidas?e.leidas.length:0)+'/13 · '+(e.puntos||0)+' pts'+(n===nombrePerfil()?' · activo':'')+'</span>'; }).join(' '); }
+function pintarPerfilesDialogo(){ let el=document.getElementById('listaPerfilesDialogo'); if(!el) return; let nombres=Object.keys(_perfilesData.perfiles||{}); el.innerHTML=nombres.map(n=>{ let e=_perfilesData.perfiles[n]||{}; return '<div class="perfil-row '+(n===nombrePerfil()?'activo':'')+'"><div><strong>👤 '+n+'</strong>'+(n===nombrePerfil()?' · activo':'')+'<div class="muted small">'+(e.leidas?e.leidas.length:0)+' de 13 secciones · '+(e.puntos||0)+' puntos · '+(e.reflexiones?e.reflexiones.length:0)+' reflexiones</div></div><div style="display:flex;gap:6px;flex-wrap:wrap">'+(n!==nombrePerfil()?'<button class="btn" onclick="cambiarPerfil(\''+n.replace(/'/g,"\\'")+'\')">Usar este perfil</button>':'<span class="badge">Estás acá</span>')+'<button onclick="borrarPerfil(\''+n.replace(/'/g,"\\'")+'\')">Borrar</button></div></div>'; }).join(''); let rn=document.getElementById('inputRenombrar'); if(rn) rn.value=nombrePerfil(); }
+function abrirPerfiles(){ pintarPerfilesDialogo(); let d=document.getElementById('dialogPerfil'); if(d.showModal) d.showModal(); else d.setAttribute('open',''); }
+function cerrarPerfiles(){ let d=document.getElementById('dialogPerfil'); if(d.close) d.close(); else d.removeAttribute('open'); }
+function crearPerfilDesdeInput(){ let inp=document.getElementById('inputNuevoPerfil'); let nombre=(inp?.value||'').trim(); if(!nombre){ toast('Escribí un nombre para el perfil nuevo. Por ejemplo: Ana.'); return; } if(_perfilesData.perfiles[nombre]){ toast('Ya existe un perfil con ese nombre. Elegí otro o usalo.'); return; } guardarPerfiles(); _perfilesData.perfiles[nombre]=estadoVacio(); _perfilesData.activo=nombre; estado=estadoVacio(); guardarPerfiles(); sessionStorage.setItem('tao-reset-msg','Perfil '+nombre+' creado. Empezás de 0, sin borrar los otros perfiles.'); cerrarPerfiles(); setTimeout(()=>location.reload(),250); }
+function cambiarPerfil(nombre){ if(!_perfilesData.perfiles[nombre]) return; guardarPerfiles(); _perfilesData.activo=nombre; estado={...estadoVacio(),..._perfilesData.perfiles[nombre]}; guardarPerfiles(); sessionStorage.setItem('tao-reset-msg','Ahora estás en el perfil '+nombre+'.'); cerrarPerfiles(); setTimeout(()=>location.reload(),250); }
+function borrarPerfil(nombre){ let nombres=Object.keys(_perfilesData.perfiles||{}); if(nombres.length<=1){ toast('No se puede borrar el único perfil. Creá otro primero.'); return; } if(!confirm('¿Borrar el perfil '+nombre+' con todo su progreso? Los otros perfiles no se tocan.')) return; delete _perfilesData.perfiles[nombre]; if(_perfilesData.activo===nombre){ _perfilesData.activo=Object.keys(_perfilesData.perfiles)[0]; estado={...estadoVacio(),..._perfilesData.perfiles[_perfilesData.activo]}; } guardarPerfiles(); sessionStorage.setItem('tao-reset-msg','Perfil '+nombre+' borrado.'); setTimeout(()=>location.reload(),250); }
+function renombrarPerfilActual(){ let inp=document.getElementById('inputRenombrar'); let nuevo=(inp?.value||'').trim(); let actual=nombrePerfil(); if(!nuevo||nuevo===actual){ toast('Escribí un nombre distinto.'); return; } if(_perfilesData.perfiles[nuevo]){ toast('Ya existe un perfil con ese nombre.'); return; } _perfilesData.perfiles[nuevo]=_perfilesData.perfiles[actual]; delete _perfilesData.perfiles[actual]; _perfilesData.activo=nuevo; guardarPerfiles(); sessionStorage.setItem('tao-reset-msg','Perfil renombrado a '+nuevo+'.'); setTimeout(()=>location.reload(),250); }
+// --- Respiración guiada ---
+let respInt=null, respTotal=60, respQuedan=0, respVueltas=0, respFaseIdx=0, respFaseSeg=0;
+const RESP_FASES=[{nombre:'Inhalá',seg:4,clase:'fase-inhalar'},{nombre:'Sostené',seg:4,clase:'fase-sostener'},{nombre:'Exhalá',seg:6,clase:'fase-exhalar'}];
+function pintarResp(){ let f=RESP_FASES[respFaseIdx]; let c=document.getElementById('respCircle'); if(!c) return; c.className='resp-circle '+f.clase; document.getElementById('respFase').textContent=f.nombre; document.getElementById('respCount').textContent=respFaseSeg; document.getElementById('respCiclo').textContent='Ciclo: Inhalá 4 · Sostené 4 · Exhalá 6'; let usado=respTotal-respQuedan; document.getElementById('respTimer').textContent='Tiempo: '+Math.floor(usado/60)+':'+String(usado%60).padStart(2,'0')+' / '+Math.floor(respTotal/60)+':'+String(respTotal%60).padStart(2,'0')+' · Vueltas: '+respVueltas; document.getElementById('respBarra').style.width=Math.round(usado/respTotal*100)+'%'; }
+function iniciarRespiracion(min){ detenerRespiracion(); respTotal=min*60; respQuedan=respTotal; respVueltas=0; respFaseIdx=0; respFaseSeg=RESP_FASES[0].seg; document.getElementById('respMsg').textContent='Empezamos. Mirá el círculo. Inhalá por la nariz, suave.'; pintarResp(); sonar(); respInt=setInterval(()=>{ respQuedan--; respFaseSeg--; if(respFaseSeg<=0){ respFaseIdx=(respFaseIdx+1)%3; if(respFaseIdx===0){ respVueltas++; } respFaseSeg=RESP_FASES[respFaseIdx].seg; if(respFaseIdx===0) sonar(); } if(respQuedan<=0){ clearInterval(respInt); respInt=null; document.getElementById('respFase').textContent='Listo 🌸'; document.getElementById('respCount').textContent='✓'; document.getElementById('respCircle').className='resp-circle'; document.getElementById('respMsg').textContent='¡Completaste la respiración! Quedate un momento en calma.'; document.getElementById('respBarra').style.width='100%'; document.getElementById('respTimer').textContent='Tiempo: '+Math.floor(respTotal/60)+':00 / '+Math.floor(respTotal/60)+':00 · Vueltas: '+respVueltas; estado.puntos+=10; guardar(); toast('¡Completaste la respiración guiada! +10 puntos.'); sonar(); return; } pintarResp(); },1000); }
+function detenerRespiracion(){ if(respInt){clearInterval(respInt); respInt=null;} let c=document.getElementById('respCircle'); if(c){c.className='resp-circle';} let f=document.getElementById('respFase'); if(f) f.textContent='Detenido'; let n=document.getElementById('respCount'); if(n) n.textContent='—'; let m=document.getElementById('respMsg'); if(m) m.textContent='Práctica detenida. Podés empezar de nuevo cuando quieras.'; let b=document.getElementById('respBarra'); if(b) b.style.width='0%'; }
+function leerEnVozAlta(id){ try{ if(!('speechSynthesis' in window)){toast('En este navegador no está disponible la lectura en voz alta. Podés leer en silencio, sin apuro.'); return;} window.speechSynthesis.cancel(); let el=document.getElementById(id); let txt=(el?el.innerText:'')||''; if(!txt){toast('No encontré texto para leer.'); return;} let u=new SpeechSynthesisUtterance(txt.slice(0,4000)); u.lang='es-AR'; window.speechSynthesis.speak(u);}catch{toast('No se pudo leer. Podés leer en silencio.');} }
+function detenerVoz(){ try{window.speechSynthesis&&window.speechSynthesis.cancel();}catch{} }
+document.getElementById('sliderYY').oninput=e=>{let v=+e.target.value; document.getElementById('textoYY').textContent=v<35?'Más Yin: noche, frío, quietud y descanso.':v>65?'Más Yang: día, calor, movimiento y actividad.':'En el medio queda el equilibrio.'; document.getElementById('pathYY').setAttribute('opacity', (v/100).toFixed(2));};
+// Ejercicios
+let ejercicios=[{n:'El delfín',p:'Moverse con suavidad y soltar tensión.',s:'Como cuando el agua te sostiene y el cuerpo pesa menos.'},{n:'El gato se estira',p:'Estirar la columna con suavidad.',s:'Como ese estirón rico después de estar mucho sentado.'},{n:'El mono se divierte',p:'Aflojar el cuerpo con juego y ligereza.',s:'Como reírte en medio de un día pesado y aflojar la cara.'},{n:'El faisán despliega sus alas',p:'Abrir el pecho y alargar la columna.',s:'Como desperezarte a la mañana y abrir los brazos.'},{n:'La montaña',p:'Encontrar firmeza y calma en la postura.',s:'Como estar parado, firme, sin pelearte con el viento.'},{n:'El pájaro vuela',p:'Mover los brazos con ligereza y atención.',s:'Como cuando el aire te despeja y respirás más hondo.'}];
+document.getElementById('ejercicios').innerHTML=ejercicios.map(e=>'<article class="card"><h3>'+e.n+'</h3><p><strong>Para qué:</strong> '+e.p+'</p><p><strong>Cómo se siente:</strong> '+e.s+'</p><p class="muted small">Si duele, pará. Hacelo más chico. No fuerces.</p></article>').join('');
+// Hábitos
+let habitos=['Comer despacio','Caminar al sol','Dormir a horario','Escuchar antes de responder','Ordenar un cajón','Regar una planta'];
+estado.habitos=estado.habitos||[]; document.getElementById('habitos').innerHTML=habitos.map((h,i)=>'<label class="card" style="display:flex;gap:10px"><input type="checkbox" data-habito="'+i+'" '+(estado.habitos.includes(i)?'checked':'')+' style="width:28px;height:28px;min-width:28px"> <span><strong>'+h+'</strong><span class="muted small" style="display:block">Un paso chiquito, hoy.</span></span></label>').join(''); document.querySelectorAll('[data-habito]').forEach(cb=>cb.onchange=()=>{ let idx=+cb.dataset.habito; if(cb.checked && !estado.habitos.includes(idx)) estado.habitos.push(idx); if(!cb.checked) estado.habitos=estado.habitos.filter(x=>x!==idx); guardar(); });
+// Glosario
+let glosario=[['Tao','Camino y orden natural por donde va la vida.'],['Wu Wei','Actuar sin forzar, como el agua.'],['Yin','La cara quieta: noche, frío, descanso, luna.'],['Yang','La cara activa: día, calor, movimiento, sol.'],['Qi','La energía vital que te mueve.'],['Jing','Esencia: la reserva que te sostiene en el fondo.'],['Shen','Espíritu: la luz de la mirada.'],['Tan Tien','Tu centro, bajo el ombligo y hacia adentro.'],['Meridiano','Un canal por donde circula el Qi, como un río.'],['Ren Mai','El canal que va por adelante del cuerpo.'],['Du Mai','El canal que va por atrás del cuerpo.'],['Tao Yin','Gimnasia suave para guiar el Qi. En este nombre, Tao es guiar y Yin es estirar.'],['Qi Gong','Trabajo con la energía: ejercicios, respiración y atención.'],['Órbita Microcósmica','Vuelta del Qi: sube por Du Mai y baja por Ren Mai.']];
+function pintarGlosario(f=''){ let list=glosario.filter(x=>(x[0]+x[1]).toLowerCase().includes(f.toLowerCase())); document.getElementById('listaGlosario').innerHTML=list.length?list.map(x=>'<article class="card"><h3>'+x[0]+'</h3><p>'+x[1]+'</p></article>').join(''):'<p>No encontré ese término. Probá con otra palabra.</p>'; }
+document.getElementById('buscarGlosario').oninput=e=>pintarGlosario(e.target.value); pintarGlosario();
+// Flashcards
+let tarjetas=[['¿Qué es el Tao?','Camino y orden natural por donde va la vida.'],['¿Qué es Wu Wei?','Actuar sin forzar, como el agua.'],['¿Qué es el Qi?','La energía vital que te mueve.'],['¿Qué es un meridiano?','Un canal por donde circula el Qi.'],['¿Qué es Tao Yin?','Gimnasia suave para guiar el Qi.'],['¿Qué es el Tan Tien?','Tu centro, bajo el ombligo y hacia adentro.'],['¿Qué es Shen?','Espíritu: la luz de la mirada.'],['¿Por dónde sube el Qi en la Órbita?','Por Du Mai atrás, y baja por Ren Mai adelante.']];
+let ti=0, acordadas=0;
+function pintarFlash(){ document.getElementById('flashQ').textContent=tarjetas[ti][0]; document.getElementById('flashA').textContent=tarjetas[ti][1]; document.getElementById('flashCard').classList.remove('flip'); document.getElementById('flashInfo').textContent='Tarjeta '+(ti+1)+' de '+tarjetas.length+' · Me las acordé: '+acordadas; }
+function voltear(){ document.getElementById('flashCard').classList.toggle('flip'); }
+function flashBien(){ acordadas++; estado.puntos+=2; guardar(); pintarFlash(); sonar(); }
+function flashRepaso(){ pintarFlash(); }
+function flashSig(){ ti=(ti+1)%tarjetas.length; pintarFlash(); }
+pintarFlash();
+// Quiz genérico
+window._quizReiniciar=window._quizReiniciar||{}; function crearQuiz(contId, preguntas){ window._quizReiniciar[contId]=()=>crearQuiz(contId, preguntas); let idx=0, puntosLocal=0; function pintar(){ if(idx>=preguntas.length){ document.getElementById(contId).innerHTML='<p><strong>¡Terminaste!</strong> 🎉 Aciertos: '+puntosLocal+' de '+preguntas.length+'</p><button onclick="window._quizReiniciar[\''+contId+'\']()">Volver a jugar</button>'; return; } let q=preguntas[idx]; document.getElementById(contId).innerHTML='<p><strong>Pregunta '+(idx+1)+' de '+preguntas.length+'</strong></p><p style="font-size:1.15rem">'+q.q+'</p>'+q.opts.map((o,i)=>'<button class="quiz-opt" data-i="'+i+'">'+o+'</button>').join('')+'<p id="exp-'+contId+'" class="muted"></p>'; document.getElementById(contId).querySelectorAll('.quiz-opt').forEach(b=>b.onclick=()=>{ let i=+b.dataset.i; if(i===q.a){ b.classList.add('correct'); document.getElementById('exp-'+contId).textContent='✓ '+q.why; estado.puntos+=10; puntosLocal++; guardar(); sonar(); } else { b.classList.add('wrong'); document.getElementById('exp-'+contId).textContent='💛 Casi, te explico por qué: '+q.why; } setTimeout(()=>{idx++; pintar();},1600); }); } pintar(); }
+crearQuiz('quizYY',[{q:'En el Yin Yang, ¿qué muestra el puntito?',opts:['Que siempre hay un poquito del otro adentro','Que el dibujo quedó mal','Que hay que elegir un solo lado'],a:0,why:'Nada es solo noche o solo día: cada lado lleva un poquito del otro.'},{q:'¿Cuál de estos es más Yin?',opts:['La medianoche','El mediodía','Una carrera'],a:0,why:'Yin es noche, frío, quietud y luna.'},{q:'¿Qué pasa entre Yin y Yang con el tiempo?',opts:['Se transforman: la noche se vuelve día','Quedan siempre iguales','Uno gana y el otro desaparece'],a:0,why:'Yin y Yang se oponen, se necesitan y se transforman.'}]);
+crearQuiz('quiz1',[
+{q:'¿Qué es el Tao en este libro?',opts:['Un camino y un orden natural','Una medicina en pastillas','Un ejercicio con pesas'],a:0,why:'Tao se puede entender como camino: el orden natural por donde va la vida.'},
+{q:'¿Qué quiere decir Wu Wei?',opts:['Hacer todo apurado','Actuar sin forzar, como el agua','No hacer nunca nada'],a:1,why:'Wu Wei es actuar sin forzar. El agua no empuja la piedra: la rodea y sigue.'},
+{q:'¿Qué es el Qi?',opts:['La energía vital que te mueve','Un tipo de té','Un hueso del cuerpo'],a:0,why:'Qi es la energía vital. En el libro se compara con la nafta que te mueve.'},
+{q:'Según el ciclo, ¿a quién alimenta la Madera?',opts:['Al Fuego','Al Agua','Al Metal'],a:0,why:'Madera alimenta a Fuego, Fuego a Tierra, Tierra a Metal, Metal a Agua y Agua a Madera.'},
+{q:'¿Por dónde circula el Qi?',opts:['Por meridianos, canales como ríos','Por cables de luz','Solo por la cabeza'],a:0,why:'Los meridianos son canales por donde circula el Qi por el cuerpo.'},
+{q:'¿Qué se observa al mirar, la primera forma de diagnosticar?',opts:['La cara y la lengua','Solo la ropa','La sombra'],a:0,why:'Mirar es la primera forma: se observan la cara y la lengua.'},
+{q:'¿Qué es Tao Yin?',opts:['Gimnasia suave para guiar el Qi','Una carrera rápida','Un examen médico'],a:0,why:'Tao Yin une movimiento lento, respiración y atención para guiar el Qi.'},
+{q:'¿Qué víscera Yang acompaña al Hígado?',opts:['Vesícula','Vejiga','Estómago'],a:0,why:'Hígado (Yin) se empareja con Vesícula (Yang). Es la pareja Madera.'},
+{q:'¿Qué es un meridiano?',opts:['Un canal por donde circula el Qi','Un hueso del cuerpo','Un tipo de té'],a:0,why:'Los meridianos son canales, como ríos, por donde circula el Qi.'},
+{q:'¿Cuál es la primera forma de diagnosticar?',opts:['Mirar','Tocar el pulso','Preguntar'],a:0,why:'El orden del libro es: mirar, escuchar y oler, preguntar, tocar.'},
+{q:'¿Cuál es un principio de Falun Dafa según el libro?',opts:['Verdad','Apurarse','Competir'],a:0,why:'Los 3 principios son Verdad, Benevolencia y Tolerancia.'},
+{q:'¿Cuántos capítulos breves tiene el Tao Te King?',opts:['81','12','5'],a:0,why:'El libro dice que el Tao Te King tiene 81 capítulos breves.'}
+]);
+// Orden ciclo
+let ciclo=['Madera','Fuego','Tierra','Metal','Agua']; let actual=[...ciclo];
+function pintarCiclo(){ document.getElementById('ordenCiclo').innerHTML=actual.map((x,i)=>'<div class="orden-row"><span class="pill" style="min-width:90px;text-align:center">'+(i+1)+'. '+x+'</span><button onclick="moverCiclo('+i+',-1)" aria-label="Subir '+x+'">↑ Subir</button><button onclick="moverCiclo('+i+',1)" aria-label="Bajar '+x+'">↓ Bajar</button></div>').join(''); }
+function moverCiclo(i,d){ let j=i+d; if(j<0||j>=actual.length) return; [actual[i],actual[j]]=[actual[j],actual[i]]; pintarCiclo(); }
+function mezclarCiclo(){ actual=[...ciclo].sort(()=>Math.random()-.5); pintarCiclo(); document.getElementById('msgCiclo').textContent='Mezclado. Ordenalo con ↑ ↓.'; }
+function verificarCiclo(){ if(actual.join(',')===ciclo.join(',')){ document.getElementById('msgCiclo').textContent='✅ ¡Correcto! Madera alimenta a Fuego, Fuego a Tierra, Tierra a Metal, Metal a Agua y Agua a Madera. +10 puntos.'; estado.puntos+=10; guardar(); sonar(); } else document.getElementById('msgCiclo').textContent='💛 Todavía no quedó. Fijate cuál está fuera de lugar y movelo.'; }
+mezclarCiclo();
+// Control
+let controles=[['Madera','Tierra'],['Fuego','Metal'],['Tierra','Agua'],['Metal','Madera'],['Agua','Fuego']]; let ci=0;
+function pintarControl(){ if(ci>=controles.length){ document.getElementById('preguntaControl').textContent='¡Terminaste el juego de control! 🎉'; document.getElementById('opcionesControl').innerHTML=''; return; } let par=controles[ci]; let opts=[par[1],'Fuego','Agua'].filter((v,i,a)=>a.indexOf(v)===i).sort(()=>Math.random()-.5); if(!opts.includes(par[1])) opts[0]=par[1]; document.getElementById('preguntaControl').textContent='Según el ciclo de control, ¿a quién controla '+par[0]+'?'; document.getElementById('opcionesControl').innerHTML=opts.map(o=>'<button class="quiz-opt">'+o+'</button>').join(''); document.getElementById('opcionesControl').querySelectorAll('button').forEach(b=>b.onclick=()=>{ if(b.textContent===par[1]){ b.classList.add('correct'); estado.puntos+=10; guardar(); sonar(); } else b.classList.add('wrong'); setTimeout(()=>{ci++; pintarControl();},1200); }); }
+pintarControl();
+// Memoria
+let pares=[['Tao','Camino y orden natural'],['Qi','Energía vital'],['Tan Tien','Tu centro'],['Meridiano','Canal del Qi'],['Wu Wei','Actuar sin forzar'],['Shen','Luz de la mirada'],['Yin','Noche y descanso'],['Yang','Día y movimiento']];
+let cartas=[]; pares.forEach((p,i)=>{cartas.push({t:p[0],id:i}); cartas.push({t:p[1],id:i});}); cartas.sort(()=>Math.random()-.5);
+let sel=[], encontrados=0;
+function pintarMem(){ document.getElementById('memoria').innerHTML=cartas.map((c,i)=>'<button data-i="'+i+'" style="background:'+(c.ok?'#DFF3E2':'#fff')+'">'+(c.ok||sel.includes(i)?c.t:'?')+'</button>').join(''); document.getElementById('memoria').querySelectorAll('button').forEach(b=>b.onclick=()=>{let i=+b.dataset.i; if(cartas[i].ok||sel.includes(i)||sel.length===2) return; sel.push(i); pintarMem(); if(sel.length===2){ setTimeout(()=>{ let [a,b2]=sel; if(cartas[a].id===cartas[b2].id){cartas[a].ok=cartas[b2].ok=true; encontrados++; estado.puntos+=10; guardar(); sonar(); document.getElementById('msgMem').textContent='¡Par encontrado!'; if(encontrados===pares.length) document.getElementById('msgMem').textContent='¡Encontraste los 8 pares! 👏';} sel=[]; pintarMem();},700); } }); }
+function reiniciarMemoria(){ cartas=[]; pares.forEach((p,i)=>{cartas.push({t:p[0],id:i}); cartas.push({t:p[1],id:i});}); cartas.sort(()=>Math.random()-.5); sel=[]; encontrados=0; document.getElementById('msgMem').textContent='Mezclado de nuevo. Buscá los pares.'; pintarMem(); }
+pintarMem();
+// Frases
+let frasesJ=[{t:'El Tao es como un ___ por donde va la vida.',opts:['camino','muro','candado'],a:0},{t:'Wu Wei es actuar sin ___.',opts:['forzar','respirar','dormir'],a:0},{t:'El Qi circula por los ___.',opts:['meridianos','zapatos','relojes'],a:0},{t:'En Tao Yin, tu centro es el ___.',opts:['Tan Tien','codo','talón'],a:0},{t:'Madera alimenta a ___.',opts:['Fuego','Agua','Metal'],a:0}];
+document.getElementById('frases').innerHTML=frasesJ.map((f,i)=>'<div style="margin:10px 0"><p><strong>'+(i+1)+'.</strong> '+f.t+'</p>'+f.opts.map((o,j)=>'<button class="quiz-opt" onclick="respFrase(this,'+i+','+j+')">'+o+'</button>').join('')+'<p id="fraseMsg'+i+'" class="muted"></p></div>').join('');
+function respFrase(btn,i,j){ if(j===frasesJ[i].a){ btn.classList.add('correct'); document.getElementById('fraseMsg'+i).textContent='✅ Correcto.'; estado.puntos+=10; guardar(); sonar(); } else { btn.classList.add('wrong'); document.getElementById('fraseMsg'+i).textContent='💛 Casi. La respuesta era la opción marcada en verde.'; } }
+// Práctica 1 min
+let timerInt=null, seg=0; function detenerPractica(){ if(timerInt){clearInterval(timerInt); timerInt=null;} document.getElementById('timerSonrisa').textContent='Práctica detenida. Podés empezar de nuevo cuando quieras.'; }
+function iniciarPractica(tipo){ if(timerInt) clearInterval(timerInt); seg=0; document.getElementById('timerSonrisa').textContent='Tiempo: 0:00 / 1:00 · Respirá suave. La panza se relaja al inhalar.'; timerInt=setInterval(()=>{seg++; let m=Math.floor(seg/60), s=String(seg%60).padStart(2,'0'); document.getElementById('timerSonrisa').textContent='Tiempo: '+m+':'+s+' / 1:00 · Exhalá y dejá que el cuerpo pese un poquito menos.'; if(seg>=60){clearInterval(timerInt); document.getElementById('timerSonrisa').textContent='¡Completaste la Sonrisa Interior! 🌸'; estado.puntos+=10; guardar(); sonar(); toast('¡Completaste la Sonrisa Interior! 🌸');}},1000); }
+// Reflexiones
+function mostrarReflex(){ document.getElementById('listaReflex').innerHTML=estado.reflexiones.map(r=>'<div class="card" style="margin-top:10px"><p class="muted small">'+new Date(r.fecha).toLocaleString('es-AR')+'</p><p><strong>¿Cuándo forzaste algo?</strong> '+r.r1+'</p><p><strong>¿Yin / Yang?</strong> '+r.r2+'</p><p><strong>¿Hábito?</strong> '+r.r3+'</p></div>').join(''); }
+function guardarReflexion(){ let r1=document.getElementById('r1').value.trim(), r2=document.getElementById('r2').value.trim(), r3=document.getElementById('r3').value.trim(); if(!r1&&!r2&&!r3){ document.getElementById('msgReflex').textContent='Escribí al menos una respuesta para guardarla.'; return; } estado.reflexiones.push({r1,r2,r3,fecha:new Date().toISOString()}); guardar(); mostrarReflex(); document.getElementById('msgReflex').textContent='Reflexión guardada.'; ['r1','r2','r3'].forEach(id=>document.getElementById(id).value=''); }
+mostrarReflex(); actualizar();
+try{let m=sessionStorage.getItem('tao-reset-msg'); if(m){sessionStorage.removeItem('tao-reset-msg'); setTimeout(()=>toast(m),400);}}catch{};
+</script>
+</body>
+</html>
